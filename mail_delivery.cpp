@@ -43,6 +43,7 @@ int32_t main(){
         cout<<path[i]<<" ";
 
     }
+    
     cout<<endl;
 
 
